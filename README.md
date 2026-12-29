@@ -226,7 +226,7 @@ product_multi_keyword_search/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
-│
+├── tests/
 └── models/
     ├── __init__.py
     └── product_template.py
@@ -397,7 +397,7 @@ Please verify:
 
 ## License
 
-This project is licensed under the **GNU Lesser General Public License v2.1**.
+This project is licensed under the **GNU Lesser General Public License v3.0**.
 
 See the [LICENSE](LICENSE) file for the complete license text.
 
